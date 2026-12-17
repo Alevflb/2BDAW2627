@@ -29,7 +29,7 @@
     ?>
     <form action="" method="post">
         <input type="hidden" name="ejercicios" value="ej1">
-        <label for="telefono">Telefonito</label><input type="text" name="telefono" value=""><br>
+        <label for="telefono">Telefonito</label><input type="text" name="telefono" value="<?= htmlspecialchars($tmp_tel) ?>"><br>
         <input type="submit" value="ENVIAR">
     </form>
 </body>

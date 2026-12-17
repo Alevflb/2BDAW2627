@@ -21,7 +21,7 @@
     </form>
     <?php
     $esEntero = filter_var($_GET["entero"], FILTER_VALIDATE_INT);
-    if(!$esEntero){
+    if(filter_var($_GET["entero"], FILTER_VALIDATE_INT) === false){
         echo "<p class='error'>El dato introducido no es un número entero</p>";
     }else{
         echo "<p class='acierto'>".$esEntero."</p>";
